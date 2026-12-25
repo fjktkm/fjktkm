@@ -5,15 +5,15 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/profile-summary-cards.yml':
         - 'actions/checkout@v7.0.1'
-        - 'vn7n24fzkq/github-profile-summary-cards@v0.13.0'
+        - 'vn7n24fzkq/github-profile-summary-cards@v0.14.0'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'vn7n24fzkq/github-profile-summary-cards@v0.13.0':
-        ref: 'v0.13.0'
-        commit: 'sha1-7022eb6bd48de38b092f54110a8ff8185f2ac4a1'
+    'vn7n24fzkq/github-profile-summary-cards@v0.14.0':
+        ref: 'v0.14.0'
+        commit: 'sha1-b3a5e6338c3e18d17c57d7e5e14748681ae433b0'
         owner_id: 20241522
         repo_id: 292074617
